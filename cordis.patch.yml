@@ -1,0 +1,5 @@
+# dsh-protocol-theme: hängt die Browser-Hälfte ein, wenn das Paket mit
+# `dsh plugin --profile <profil> add` installiert wird. Die Host-Hälfte ist leer.
+- insert:
+    - id: dsh-protocol-theme
+      name: dsh-protocol-theme

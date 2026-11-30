@@ -1,0 +1,34 @@
+{
+  "name": "dsh-protocol-theme",
+  "version": "1.2.0",
+  "description": "Protocol - a calm dark theme for DeepSeek Harness: animated silk wave, hairlines, Inter, opaque composer. DSH colours and DeepSeek blue stay intact.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": ["dsh-plugin", "deepseek-harness", "dsh", "theme", "dark", "protocol", "dark-theme"],
+  "dsh": {
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ],
+      "platform": "web",
+      "immediately": true
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": ["lib/index.js", "lib/client.js", "cordis.patch.yml", "README.md", "README.de.md", "CHANGELOG.md", "CHANGELOG.de.md", "LICENSE", "assets/Inter-OFL.txt", "assets/screenshot-startseite.png"],
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": { "node": "^22.19.0 || >=24.0.0" },
+  "license": "MIT",
+  "author": "Axi (Original 1.1.1); Aenderungen 1.2.0 lokal, siehe CHANGELOG.md"
+}
