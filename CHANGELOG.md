@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 – 30 Nov 2026
+
+- The start-page screenshot is cropped to the theme area: no sidebar, no workspace or session names.
+
 ## 1.2.0 – 30 Nov 2026
 
 Baseline: version 1.1.1 by Axi (MIT). Every figure below was measured in the running window; pixel values refer to the screen.

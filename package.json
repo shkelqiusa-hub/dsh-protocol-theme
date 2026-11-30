@@ -1,6 +1,6 @@
 {
   "name": "dsh-protocol-theme",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Protocol - a calm dark theme for DeepSeek Harness: animated silk wave, hairlines, Inter, opaque composer. DSH colours and DeepSeek blue stay intact.",
   "type": "module",
   "main": "lib/index.js",
